@@ -63,3 +63,4 @@ follow each doc's own "Read also" list:
 - Reviewing a changeset or PR, or opening or updating a PR → `.agents/docs/code-review.md`
 - Self-reviewing, or opening or updating a PR → also `.agents/docs/self-review-rules.md`
 - Capturing a lesson or adding/updating agent docs → `.agents/docs/README.md`
+- Any task in the WoW4Ever fork (session start, handoff, PRs, ledger) → `docs/agents/AGENTS.md`
